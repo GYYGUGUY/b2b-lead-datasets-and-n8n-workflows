@@ -1,8 +1,9 @@
 # Spotless Studios — B2B Lead Datasets & n8n Workflows
 
-Open-source n8n automation templates and free 50-row B2B sample CSV datasets powered by **[Spotless Studios' 59 Live Apify Scrapers](https://apify.com/spotless_studios)**.
+Open-source n8n automation templates and **30 free 50-row B2B sample CSV datasets** powered by **[Spotless Studios' 79 Live Apify Scrapers](https://apify.com/spotless_studios)**.
 
-🌐 **Interactive Storefront & Live CSV Previews:** https://gyyguguy.github.io/b2b-lead-datasets-and-n8n-workflows/
+🌐 **Interactive Storefront & Live CSV Previews:** https://gyyguguy.github.io/b2b-lead-datasets-and-n8n-workflows/  
+🛒 **Full Enriched CSV Packs & Vaults (37 Products):** https://spotlessstudio.gumroad.com
 
 ---
 
@@ -22,20 +23,21 @@ Import any `.n8n.json` file directly into n8n (**Workflows → Import from File*
 
 ---
 
-## 📊 Free 50-Row Sample CSV Datasets (`sample-datasets/`)
+## 📊 30 Free 50-Row Sample CSV Datasets (`sample-datasets/`)
 
-Inspect or import directly into Clay, Smartlead, Instantly, HubSpot, or Excel:
+All 30 sample CSVs live in [`sample-datasets/`](sample-datasets/) and can be previewed + purchased in full on the [Interactive Hub](https://gyyguguy.github.io/b2b-lead-datasets-and-n8n-workflows/#catalog) or directly on [Gumroad](https://spotlessstudio.gumroad.com).
 
-- [`shopify-plus-platinum-premier-agencies-sample-50.csv`](sample-datasets/shopify-plus-platinum-premier-agencies-sample-50.csv) — Verified Platinum/Premier Shopify agencies, emails, team sizes, client case studies
-- [`webflow-certified-agencies-leads-sample-50.csv`](sample-datasets/webflow-certified-agencies-leads-sample-50.csv) — Certified/Premium Webflow agencies, hourly design/dev rates, minimum budgets
-- [`us-sled-gov-it-software-rfps-sample-50.csv`](sample-datasets/us-sled-gov-it-software-rfps-sample-50.csv) — Active US state & local government IT, cloud & cybersecurity RFPs with closing dates
-- [`stripe-verified-partners-directory-sample-50.csv`](sample-datasets/stripe-verified-partners-directory-sample-50.csv) — Verified Stripe implementation partners, products, certified staff counts
+- **Ultimate 20-Pack B2B Lead Vault (7,143 rows · $399):** https://spotlessstudio.gumroad.com/l/ssyxg
+- **Healthcare, Pharma & Biotech Vault (1,781 rows · $199):** https://spotlessstudio.gumroad.com/l/vgkwjq
+- **Gov Contracts, UK Tenders & Nonprofits Vault (1,654 rows · $199):** https://spotlessstudio.gumroad.com/l/phaxdl
+- **SaaS Founders, DevTools & Ecosystems Vault (1,672 rows · $199):** https://spotlessstudio.gumroad.com/l/fjxpoo
+- **FinTech, Banks, Web3, Capital & Podcasts Vault (2,036 rows · $199):** https://spotlessstudio.gumroad.com/l/qeqpdj
 
 ---
 
-## 💼 Instant Full CSV Packs ($49) & Custom Managed Data Feeds
+## 💼 Custom Managed Data Feeds
 
-Want the complete deduplicated CSV packs (**870 verified rows across all 4 packs for $129**, or **$49/pack**) delivered instantly without running scrapers, or a custom daily/hourly CRM/BigQuery/Slack feed?
+Need bespoke anti-bot bypass, scheduled BigQuery/Postgres/Snowflake syncs, or daily Slack/Clay enrichment pipelines?
 
-👉 **Email:** [spotless.studios.info@gmail.com](mailto:spotless.studios.info@gmail.com?subject=Full%20B2B%20CSV%20Pack%20%2F%20Custom%20Feed)  
-👉 **Apify Store Portfolio (59 Public Actors):** https://apify.com/spotless_studios
+👉 **Email:** [spotless.studios.info@gmail.com](mailto:spotless.studios.info@gmail.com?subject=Custom%20Managed%20Data%20Feed)  
+👉 **Apify Store Portfolio (79 Public Actors):** https://apify.com/spotless_studios

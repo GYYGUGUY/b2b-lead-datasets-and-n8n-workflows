@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Spotless Studios — B2B Lead Datasets, n8n Workflows &amp; Apify Scrapers</title>
-<meta name="description" content="Download free 50-row B2B lead CSV samples, 7 ready-to-import n8n automation workflows, and run 58 live pay-per-event scrapers on Apify Store." />
+<title>Spotless Studios — 30 B2B Lead Datasets, n8n Workflows &amp; 79 Apify Scrapers</title>
+<meta name="description" content="Download free 50-row B2B lead CSV samples, 7 ready-to-import n8n automation workflows, 30 enriched commercial CSV packs on Gumroad, and run 79 live pay-per-event scrapers on Apify Store." />
 <style>
   :root { --bg:#0b0f17; --card:#121826; --muted:#94a3b8; --text:#f1f5f9; --accent:#10b981; --accent2:#38bdf8; --border:#1e293b; }
   * { box-sizing:border-box; }
@@ -15,7 +15,7 @@
   .hero { padding:40px 28px; background:radial-gradient(circle at top right, rgba(16,185,129,0.14), transparent 55%), var(--card); border:1px solid var(--border); border-radius:16px; margin-bottom:32px; }
   .badge { display:inline-block; padding:4px 10px; border-radius:999px; background:rgba(16,185,129,0.14); color:var(--accent); font-size:12px; font-weight:600; letter-spacing:.03em; margin-bottom:12px; }
   h1 { margin:0 0 12px; font-size:clamp(26px, 4vw, 40px); line-height:1.18; }
-  .sub { color:var(--muted); max-width:760px; margin:0 0 22px; font-size:16px; }
+  .sub { color:var(--muted); max-width:780px; margin:0 0 22px; font-size:16px; }
   .cta-row { display:flex; flex-wrap:wrap; gap:12px; }
   .btn { display:inline-block; padding:10px 18px; border-radius:8px; font-weight:600; font-size:14px; border:1px solid var(--border); background:#182234; color:var(--text); cursor:pointer; }
   .btn.primary { background:var(--accent); color:#052e16; border-color:var(--accent); }
@@ -29,7 +29,7 @@
   .tabs { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:14px; }
   .tab { padding:8px 14px; border-radius:8px; background:var(--card); border:1px solid var(--border); color:var(--muted); cursor:pointer; font-size:13px; font-weight:600; }
   .tab.active { background:var(--accent2); color:#082f49; border-color:var(--accent2); }
-  .table-wrap { overflow-x:auto; border:1px solid var(--border); border-radius:12px; background:var(--card); }
+  .table-wrap { overflow-x:auto; border:1px solid var(--border); border-radius:12px; background:var(--card); margin-bottom:16px; }
   table { width:100%; border-collapse:collapse; font-size:13px; }
   th, td { padding:9px 12px; border-bottom:1px solid var(--border); text-align:left; max-width:240px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
   th { background:#0f172a; color:var(--accent2); font-weight:600; }
@@ -40,14 +40,14 @@
 <body>
 <div class="wrap">
   <section class="hero">
-    <span class="badge">59 LIVE APIFY ACTORS · VERIFIED B2B DATA &amp; AUTOMATION</span>
+    <span class="badge">79 LIVE APIFY ACTORS · 30 ENRICHED B2B CSV PACKS · 9,378 VERIFIED ROWS</span>
     <h1>Spotless Studios — B2B Lead Datasets &amp; n8n Workflows</h1>
-    <p class="sub">Skip brittle scrapers and manual list building. Preview 50-row verified B2B CSV datasets, import ready-to-run n8n Slack &amp; Google Sheets automations, or run 59 pay-per-event scrapers on Apify Store.</p>
+    <p class="sub">Skip brittle scrapers and manual list building. Preview 50-row verified B2B CSV samples, download instant enriched CSV packs on Gumroad (with <code>leadScore</code>, <code>outreachTier</code>, and <code>coldOutreachHook</code>), import ready-to-run n8n automations, or run 79 pay-per-event scrapers on Apify Store.</p>
     <div class="cta-row">
-      <a class="btn primary" href="#datasets">Preview Free Sample CSVs</a>
-      <a class="btn" href="#workflows">Download n8n Workflows</a>
-      <a class="btn" href="mailto:spotless.studios.info@gmail.com?subject=Instant%20Full%20B2B%20CSV%20Bundle%20(%24129)">Order Full Bundle ($129)</a>
-      <a class="btn" href="https://apify.com/spotless_studios" target="_blank" rel="noopener">Apify Store (59 Actors) →</a>
+      <a class="btn primary" href="#datasets">Preview Free 50-Row Samples</a>
+      <a class="btn" href="#catalog">Browse All 37 Gumroad Packs</a>
+      <a class="btn" href="https://spotlessstudio.gumroad.com/l/ssyxg" target="_blank" rel="noopener">Ultimate 20-Pack Vault (7,143 Rows · $399)</a>
+      <a class="btn" href="https://apify.com/spotless_studios" target="_blank" rel="noopener">Apify Store (79 Actors) →</a>
     </div>
   </section>
 
@@ -55,13 +55,76 @@
   <div class="tabs" id="csvTabs"></div>
   <div style="display:flex; flex-wrap:wrap; gap:10px; align-items:center; margin-bottom:12px;">
     <a id="csvDownloadBtn" class="btn primary" download>Download 50-Row Sample CSV</a>
+    <a id="csvBuyFullBtn" class="btn" target="_blank" rel="noopener">Buy Full Clean CSV on Gumroad →</a>
     <a id="csvRunActorBtn" class="btn" target="_blank" rel="noopener">Run Live on Apify Store</a>
-    <a id="csvBuyFullBtn" class="btn">Buy Full Clean CSV ($49)</a>
     <span id="csvSummary" style="color:var(--muted); font-size:13px;"></span>
   </div>
   <div class="table-wrap"><table id="csvTable"><tbody><tr><td>Loading sample preview...</td></tr></tbody></table></div>
 
-  <h2 id="workflows">2. Ready-to-Import n8n Automation Workflows</h2>
+  <h2 id="bundles">2. Vertical Mega-Bundles &amp; All-Access Vaults (Instant Gumroad Download)</h2>
+  <div class="grid">
+    <div class="card price-box">
+      <div>
+        <div class="meta">ALL-ACCESS FLAGSHIP · 7,143 ROWS · $399</div>
+        <h3>Ultimate 20-Pack B2B Lead Vault</h3>
+        <p>All 20 enriched Batch 3 packs combined across Healthcare/Biotech, GovCon/Tenders/Nonprofits, SaaS/DevTools/YC, and FinTech/Banks/Web3/Podcasts + Outreach Playbook.</p>
+      </div>
+      <a class="btn primary" href="https://spotlessstudio.gumroad.com/l/ssyxg" target="_blank" rel="noopener">Get Ultimate Vault ($399) →</a>
+    </div>
+    <div class="card price-box">
+      <div>
+        <div class="meta">5 PACKS · 1,781 ROWS · $199</div>
+        <h3>Healthcare, Pharma &amp; Biotech Vault</h3>
+        <p>Clinical Trial Sponsors, NIH SBIR Biotech Startups, US Dental DSOs, Mental Health Clinics, and Physical Therapy Clinics (Packs 11–15).</p>
+      </div>
+      <a class="btn primary" href="https://spotlessstudio.gumroad.com/l/vgkwjq" target="_blank" rel="noopener">Get Healthcare Vault ($199) →</a>
+    </div>
+    <div class="card price-box">
+      <div>
+        <div class="meta">5 PACKS · 1,654 ROWS · $199</div>
+        <h3>Gov Contracts, UK Tenders &amp; Nonprofits Vault</h3>
+        <p>US Federal Prime Contractors ($1M+), UK Public Sector Tenders, Major 501(c)(3) Nonprofits, Federal Grants, and IDV Contract Vehicles (Packs 16–20).</p>
+      </div>
+      <a class="btn primary" href="https://spotlessstudio.gumroad.com/l/phaxdl" target="_blank" rel="noopener">Get GovCon Vault ($199) →</a>
+    </div>
+    <div class="card price-box">
+      <div>
+        <div class="meta">5 PACKS · 1,672 ROWS · $199</div>
+        <h3>SaaS Founders, DevTools &amp; Ecosystems Vault</h3>
+        <p>JetBrains SaaS Vendors, WordPress Plugin Companies (10K+), VS Code DevTool Publishers, Built-for-Shopify Apps, and YC 500 Founders (Packs 21–25).</p>
+      </div>
+      <a class="btn primary" href="https://spotlessstudio.gumroad.com/l/fjxpoo" target="_blank" rel="noopener">Get SaaS/DevTools Vault ($199) →</a>
+    </div>
+    <div class="card price-box">
+      <div>
+        <div class="meta">5 PACKS · 2,036 ROWS · $199</div>
+        <h3>FinTech, Banks, Web3, Capital &amp; Podcasts Vault</h3>
+        <p>US FDIC Banks ($100M+), DeFi Protocols ($1M+ TVL), SEC Form D Fundraisers, E-Com/DTC Podcasts, and Finance/VC Podcasts (Packs 26–30).</p>
+      </div>
+      <a class="btn primary" href="https://spotlessstudio.gumroad.com/l/qeqpdj" target="_blank" rel="noopener">Get FinTech Vault ($199) →</a>
+    </div>
+    <div class="card price-box">
+      <div>
+        <div class="meta">STARTER BUNDLES · $129 &amp; $149</div>
+        <h3>Agency/Gov ($129) &amp; SaaS/Grants ($149)</h3>
+        <p>Bundle 1 (870 rows: Shopify, Webflow, SLED RFPs, Stripe) or Bundle 2 (1,365 rows: YC, Atlassian, Podcasts, Chrome, Clinics, Grants).</p>
+      </div>
+      <div class="cta-row">
+        <a class="btn primary" href="https://spotlessstudio.gumroad.com/l/osgnw" target="_blank" rel="noopener">Bundle 1 ($129)</a>
+        <a class="btn" href="https://spotlessstudio.gumroad.com/l/levfnt" target="_blank" rel="noopener">Bundle 2 ($149)</a>
+      </div>
+    </div>
+  </div>
+
+  <h2 id="catalog">3. All 30 Individual B2B CSV Packs (Free 50-Row Sample + Instant Buy)</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>#</th><th>Dataset</th><th>Rows</th><th>Price</th><th>Free Sample</th><th>Instant Buy</th></tr></thead>
+      <tbody id="catalogBody"></tbody>
+    </table>
+  </div>
+
+  <h2 id="workflows">4. Ready-to-Import n8n Automation Workflows</h2>
   <div class="grid">
     <div class="card">
       <div>
@@ -142,47 +205,60 @@
     </div>
   </div>
 
-  <h2>3. Full CSV Packs &amp; Custom Managed Data Feeds</h2>
-  <div class="grid">
-    <div class="card price-box">
-      <div>
-        <div class="meta">ONE-TIME INSTANT DELIVERY · $49/PACK</div>
-        <h3>Single Verified Dataset Pack</h3>
-        <p>Full 200–250 row deduplicated CSV (Shopify Platinum/Premier 220 rows, Webflow Agencies 250 rows, US Gov IT RFPs 200 rows, or Stripe Partners 200 rows).</p>
-      </div>
-      <a class="btn primary" href="mailto:spotless.studios.info@gmail.com?subject=Order%20Single%20B2B%20CSV%20Pack%20(%2449)">Request Instant CSV ($49)</a>
-    </div>
-    <div class="card price-box">
-      <div>
-        <div class="meta">BEST VALUE · SAVE $67 · $129</div>
-        <h3>All-Access 4-Pack Bundle (870 Leads)</h3>
-        <p>All 4 freshly extracted CSVs (Shopify, Webflow, US SLED RFPs, Stripe Partners) ready for Clay, Smartlead, Instantly, or HubSpot.</p>
-      </div>
-      <a class="btn primary" href="mailto:spotless.studios.info@gmail.com?subject=Order%20All-Access%20870-Row%20B2B%20Bundle%20(%24129)">Get All 4 Packs ($129)</a>
-    </div>
-    <div class="card price-box">
-      <div>
-        <div class="meta">ENTERPRISE RETAINER · FROM $500/MO</div>
-        <h3>Custom Scrapers &amp; Daily CRM Feeds</h3>
-        <p>Need bespoke anti-bot bypass, scheduled BigQuery/Postgres/Snowflake syncs, or daily Slack/Clay enrichment pipelines? Built to spec.</p>
-      </div>
-      <a class="btn" href="mailto:spotless.studios.info@gmail.com?subject=Custom%20Scraper%20or%20Managed%20Feed%20Inquiry">Book Custom Feed</a>
-    </div>
-  </div>
-
   <footer>
-    <span>Spotless Studios · <a href="https://apify.com/spotless_studios" target="_blank" rel="noopener">Apify Store (59 Public Actors)</a> · <a href="https://github.com/GYYGUGUY/b2b-lead-datasets-and-n8n-workflows" target="_blank" rel="noopener">GitHub Repo</a></span>
-    <span>Contact: <a href="mailto:spotless.studios.info@gmail.com">spotless.studios.info@gmail.com</a></span>
+    <span>Spotless Studios · <a href="https://spotlessstudio.gumroad.com" target="_blank" rel="noopener">Gumroad Store (37 Products)</a> · <a href="https://apify.com/spotless_studios" target="_blank" rel="noopener">Apify Store (79 Public Actors)</a> · <a href="https://github.com/GYYGUGUY/b2b-lead-datasets-and-n8n-workflows" target="_blank" rel="noopener">GitHub Repo</a></span>
+    <span>Custom Feeds: <a href="mailto:spotless.studios.info@gmail.com">spotless.studios.info@gmail.com</a></span>
   </footer>
 </div>
 
 <script>
-const PACKS = [
-  { id:'shopify', label:'Shopify Platinum/Premier (220 full)', file:'./sample-datasets/shopify-plus-platinum-premier-agencies-sample-50.csv', actor:'https://apify.com/spotless_studios/shopify-partners-scraper', cols:[0,1,2,4,6,9] },
-  { id:'webflow', label:'Webflow Agencies (250 full)', file:'./sample-datasets/webflow-certified-agencies-leads-sample-50.csv', actor:'https://apify.com/spotless_studios/webflow-experts-scraper', cols:[0,1,5,6,7,8] },
-  { id:'sled', label:'US SLED Gov RFPs (200 full)', file:'./sample-datasets/us-sled-gov-it-software-rfps-sample-50.csv', actor:'https://apify.com/spotless_studios/sled-procurement-scraper', cols:[0,4,6,8,13,14] },
-  { id:'stripe', label:'Stripe Partners (200 full)', file:'./sample-datasets/stripe-verified-partners-directory-sample-50.csv', actor:'https://apify.com/spotless_studios/stripe-partners-scraper', cols:[0,4,6,8,10,13] }
+const PREVIEW_PACKS = [
+  { id:'shopify', label:'Shopify Agencies (220)', file:'./sample-datasets/shopify-plus-platinum-premier-agencies-sample-50.csv', gumroad:'https://spotlessstudio.gumroad.com/l/muzjme', price:'$49', actor:'https://apify.com/spotless_studios/shopify-partners-scraper', cols:[0,1,2,4,6,9] },
+  { id:'yc500', label:'YC 500 Founders (500)', file:'./sample-datasets/yc-ai-fintech-b2b-startups-500-founders-sample-50.csv', gumroad:'https://spotlessstudio.gumroad.com/l/bkfjk', price:'$99', actor:'https://apify.com/spotless_studios/yc-companies-scraper', cols:[0,1,3,4,5,14] },
+  { id:'trials', label:'Pharma Clinical Trials (130)', file:'./sample-datasets/pharma-biotech-clinical-trial-sponsors-emails-sample-50.csv', gumroad:'https://spotlessstudio.gumroad.com/l/bovpq', price:'$99', actor:'https://apify.com/spotless_studios/clinical-trials-scraper', cols:[0,2,5,7,8,16] },
+  { id:'gov', label:'Federal Prime Contractors (270)', file:'./sample-datasets/us-federal-prime-contractors-1m-plus-it-defense-sample-50.csv', gumroad:'https://spotlessstudio.gumroad.com/l/bqtlar', price:'$99', actor:'https://apify.com/spotless_studios/usaspending-contracts-scraper', cols:[0,2,4,6,9,14] },
+  { id:'banks', label:'US FDIC Banks $100M+ (500)', file:'./sample-datasets/us-fdic-community-regional-banks-100m-plus-sample-50.csv', gumroad:'https://spotlessstudio.gumroad.com/l/yxyggk', price:'$89', actor:'https://apify.com/spotless_studios/fdic-banks-scraper', cols:[0,1,2,3,6,17] },
+  { id:'formd', label:'SEC Form D Fundraisers (136)', file:'./sample-datasets/sec-form-d-private-fundraising-companies-sample-50.csv', gumroad:'https://spotlessstudio.gumroad.com/l/ohvrkd', price:'$99', actor:'https://apify.com/spotless_studios/sec-edgar-filings-scraper', cols:[0,1,2,4,5,11] },
+  { id:'podcasts', label:'E-Com & DTC Podcasts (450)', file:'./sample-datasets/ecommerce-dtc-marketing-podcast-hosts-emails-sample-50.csv', gumroad:'https://spotlessstudio.gumroad.com/l/klyqw', price:'$89', actor:'https://apify.com/spotless_studios/apple-podcasts-leads-scraper', cols:[0,1,2,4,7,13] }
 ];
+
+const ALL_PACKS = [
+  [1, 'Shopify Platinum & Premier Partner Agencies', 220, '$49', 'shopify-plus-platinum-premier-agencies-sample-50.csv', 'muzjme'],
+  [2, 'Webflow Certified & Premium Agencies', 250, '$49', 'webflow-certified-agencies-leads-sample-50.csv', 'pcdjgk'],
+  [3, 'Active US State & Local Gov IT/Software RFPs', 200, '$49', 'us-sled-gov-it-software-rfps-sample-50.csv', 'rrtijk'],
+  [4, 'Stripe Verified Implementation Partners', 200, '$49', 'stripe-verified-partners-directory-sample-50.csv', 'euklzr'],
+  [5, 'Y Combinator Hiring Startups & Founders', 250, '$49', 'yc-hiring-startups-founders-leads-sample-50.csv', 'wbprbs'],
+  [6, 'Atlassian Marketplace Cloud SaaS Vendors', 163, '$49', 'atlassian-marketplace-saas-vendors-sample-50.csv', 'ttble'],
+  [7, 'B2B Tech, SaaS & AI Podcast Hosts', 260, '$49', 'b2b-tech-ai-podcast-hosts-emails-sample-50.csv', 'adzaj'],
+  [8, 'Chrome Extension Publishers & Emails', 142, '$49', 'chrome-extension-publishers-emails-sample-50.csv', 'qxljax'],
+  [9, 'US Medical & Dental Clinics Decision-Makers', 300, '$49', 'us-medical-dental-clinics-decision-makers-sample-50.csv', 'qouie'],
+  [10, 'US Federal Grants & Funding Contacts', 250, '$49', 'us-federal-grants-funding-contacts-sample-50.csv', 'zdfupl'],
+  [11, 'Pharma & Biotech Clinical Trial Sponsors', 130, '$99', 'pharma-biotech-clinical-trial-sponsors-emails-sample-50.csv', 'bovpq'],
+  [12, 'NIH SBIR/STTR Funded Biotech & MedTech Startups', 151, '$99', 'nih-sbir-funded-biotech-medtech-startups-sample-50.csv', 'lykmduz'],
+  [13, 'US Dental Practices & DSO Decision-Makers', 500, '$79', 'us-dental-practices-dso-decision-makers-sample-50.csv', 'ifalzk'],
+  [14, 'US Mental & Behavioral Health Clinic Owners', 500, '$79', 'us-mental-behavioral-health-clinics-owners-sample-50.csv', 'raohsv'],
+  [15, 'US Physical Therapy & Rehab Clinic Owners', 500, '$79', 'us-physical-therapy-rehab-clinics-owners-sample-50.csv', 'rqcqs'],
+  [16, 'US Federal Prime Contractors ($1M+ IT & Defense)', 270, '$99', 'us-federal-prime-contractors-1m-plus-it-defense-sample-50.csv', 'bqtlar'],
+  [17, 'UK Public Sector Tenders & Buyer Emails', 500, '$89', 'uk-public-sector-tenders-buyer-emails-sample-50.csv', 'ufusz'],
+  [18, 'US Major 501(c)(3) Nonprofits ($1M+ Revenue)', 334, '$79', 'us-major-501c3-nonprofits-1m-plus-revenue-sample-50.csv', 'aarmg'],
+  [19, 'US Federal Healthcare, Energy & Defense Grants', 400, '$89', 'us-federal-healthcare-energy-defense-grants-emails-sample-50.csv', 'vefwx'],
+  [20, 'US Federal IDV Contract Vehicles ($5M+)', 150, '$99', 'us-federal-idv-contract-vehicles-5m-plus-sample-50.csv', 'tdsppj'],
+  [21, 'JetBrains Marketplace SaaS Vendors', 159, '$89', 'jetbrains-marketplace-saas-vendors-emails-sample-50.csv', 'qoexrf'],
+  [22, 'WordPress Plugin SaaS Companies (10K+ Installs)', 427, '$79', 'wordpress-plugin-saas-companies-10k-installs-sample-50.csv', 'oqmss'],
+  [23, 'VS Code Marketplace Verified DevTool Publishers', 186, '$79', 'vscode-marketplace-verified-devtool-publishers-sample-50.csv', 'ivday'],
+  [24, 'Built for Shopify SaaS App Founders', 400, '$79', 'shopify-built-for-shopify-saas-app-founders-sample-50.csv', 'tlxppv'],
+  [25, 'Y Combinator 500 AI, FinTech & B2B Founders', 500, '$99', 'yc-ai-fintech-b2b-startups-500-founders-sample-50.csv', 'bkfjk'],
+  [26, 'US FDIC Community & Regional Banks ($100M+ Assets)', 500, '$89', 'us-fdic-community-regional-banks-100m-plus-sample-50.csv', 'yxyggk'],
+  [27, 'DeFi & Web3 Protocols ($1M+ TVL)', 500, '$89', 'defi-web3-protocols-1m-plus-tvl-leads-sample-50.csv', 'bgcnnw'],
+  [28, 'SEC Form D Private Fundraising Companies', 136, '$99', 'sec-form-d-private-fundraising-companies-sample-50.csv', 'ohvrkd'],
+  [29, 'E-Commerce, DTC & Marketing Podcast Hosts', 450, '$89', 'ecommerce-dtc-marketing-podcast-hosts-emails-sample-50.csv', 'klyqw'],
+  [30, 'Finance, VC & Real Estate Investing Podcast Hosts', 450, '$89', 'finance-realestate-investing-podcast-hosts-emails-sample-50.csv', 'wjuhes']
+];
+
+document.getElementById('catalogBody').innerHTML = ALL_PACKS.map(([n, title, rows, price, sample, slug]) =>
+  `<tr><td>${n}</td><td>${title}</td><td>${rows}</td><td>${price}</td><td><a href="./sample-datasets/${sample}" download>50-Row CSV</a></td><td><a href="https://spotlessstudio.gumroad.com/l/${slug}" target="_blank" rel="noopener">Buy (${price}) →</a></td></tr>`
+).join('');
+
 function parseCsv(text) {
   const clean = text.replace(/^\uFEFF/, '');
   const rows = []; let row = []; let cur = ''; let q = false;
@@ -207,8 +283,9 @@ function parseCsv(text) {
 async function selectPack(p) {
   document.querySelectorAll('.tab').forEach((el) => el.classList.toggle('active', el.dataset.id === p.id));
   document.getElementById('csvDownloadBtn').href = p.file;
+  document.getElementById('csvBuyFullBtn').href = p.gumroad;
+  document.getElementById('csvBuyFullBtn').textContent = `Buy Full Pack (${p.price}) on Gumroad →`;
   document.getElementById('csvRunActorBtn').href = p.actor;
-  document.getElementById('csvBuyFullBtn').href = 'mailto:spotless.studios.info@gmail.com?subject=' + encodeURIComponent('Order Full Pack: ' + p.label + ' ($49)');
   document.getElementById('csvSummary').textContent = 'Showing first 8 of 50 sample rows';
   const tbl = document.getElementById('csvTable');
   try {
@@ -227,7 +304,7 @@ async function selectPack(p) {
   }
 }
 const tabsEl = document.getElementById('csvTabs');
-PACKS.forEach((p, idx) => {
+PREVIEW_PACKS.forEach((p, idx) => {
   const b = document.createElement('button');
   b.className = 'tab' + (idx === 0 ? ' active' : '');
   b.textContent = p.label;
@@ -235,7 +312,7 @@ PACKS.forEach((p, idx) => {
   b.onclick = () => selectPack(p);
   tabsEl.appendChild(b);
 });
-selectPack(PACKS[0]);
+selectPack(PREVIEW_PACKS[0]);
 </script>
 </body>
 </html>
